@@ -44,6 +44,11 @@ on-disk format for xcmsRaw files implemented in MSnbase by Laurent Gatto.
 
 All of these developments are a good reason to bump the major version, 
 and since there was a paper by Paul Benton http://pubs.acs.org/doi/abs/10.1021/ac800795f 
+"XCMS<sup>2</sup>: Processing Tandem Mass Spectrometry Data..." Due to formatting issues 
+on PubMed https://www.ncbi.nlm.nih.gov/pubmed/18627180, this XCMS<sup>2</sup> always got changed 
+to XCMS2, hence we decided to go straight to XCMS3 :-)
+
+
 
 
 
