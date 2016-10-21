@@ -27,7 +27,29 @@ processing in XCMS.
 
 We will deprecate the `nSlave` argument in April 2017, and remove it in October 2017. 
 
- 
+# Why xcms3 ?
+
+You might wonder why we jump from XCMS_1.51.X via 2.99.X straight to XCMS_3.0.0 in April 2017. 
+The reason is that behind the scenes, there are some quite substantial improvements 
+behind the scenes. First, the code is undergoing some re-factorisation, which means 
+that functions change their names, some arguments change and R files are re-structured. 
+Most of this is invisible to the end-user. During the re-organisation, Johannes also did 
+a rigorous code-review and spotted issues, e.g. in the binning functions used 
+for plotting and matchedFilter. Some of the binning functions also suffered from optimisations
+that balanced accuracy against speed and memory consumption. They were certainly important 
+back in 2006, but now we can drop some of the optimisations in favour of consistent results. 
+This implicates that with xcms3, you might not be able to _fully_ replicate all numbers 
+you obtained with some 1.X.Y version. Finally, xcms3 also paves the way for a new 
+on-disk format for xcmsRaw files implemented in MSnbase by Laurent Gatto. 
+
+All of these developments are a good reason to bump the major version, 
+and since there was a paper by Paul Benton http://pubs.acs.org/doi/abs/10.1021/ac800795f 
+
+
+
+
+
+
 
 
 
