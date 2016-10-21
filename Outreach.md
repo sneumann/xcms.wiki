@@ -1,6 +1,6 @@
 This is a set of various updates in current xcms developments.
 
-# Parallel processing in XCMS
+# New parallel processing support in XCMS
 
 XCMS has supported parallel processing since 2008 
 in several processing functions that promise a linear speed-up 
