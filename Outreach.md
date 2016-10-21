@@ -43,10 +43,9 @@ you obtained with some 1.X.Y version. Finally, xcms3 also paves the way for a ne
 on-disk format for xcmsRaw files implemented in MSnbase by Laurent Gatto. 
 
 All of these developments are a good reason to bump the major version, 
-and since there was a paper by Paul Benton  
-[XCMS<sup>2</sup>: Processing Tandem Mass Spectrometry Data...](http://pubs.acs.org/doi/abs/10.1021/ac800795f) Due to [formatting limitations
+and since there was a paper by Paul Benton [XCMS<sup>2</sup>: Processing Tandem Mass Spectrometry Data...](http://pubs.acs.org/doi/abs/10.1021/ac800795f). But due to [formatting limitations
 on PubMed](https://www.ncbi.nlm.nih.gov/pubmed/18627180), this XCMS<sup>2</sup> always got changed 
-to XCMS2, hence we decided to go straight to XCMS3 :-)
+to XCMS2, and to avoid confusion, we decided to go straight to XCMS3 !
 
 
 
