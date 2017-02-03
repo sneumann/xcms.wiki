@@ -80,7 +80,7 @@ And finally we commit the changes to the svn.
 git svn dcommit --add-author-from
 ```
 
-At last we want to merge *biocdevel* again into *devel* to be on the save side and ensure that we're completely in sync. Before doing that we wait a little for the mirroring of the Bioconductor svn to the Bioconductor github mirror to complete.
+At last we want to merge *biocdevel* again into *devel* to be on the save side and ensure that we're completely in sync. Before doing that we wait a little for the mirroring of the Bioconductor svn to the Bioconductor github mirror to complete. Don't forget to push *devel* branch to github after that.
 
 ```
 ## Being still on the biocdevel branch...
