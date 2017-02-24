@@ -88,6 +88,9 @@ git pull bioc
 
 git checkout devel
 git merge biocdevel
+
+## and push back to github
+git push origin devel
 ```
 
 
