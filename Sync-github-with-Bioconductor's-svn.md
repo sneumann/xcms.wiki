@@ -93,7 +93,22 @@ git merge biocdevel
 git push origin devel
 ```
 
+## New Bioconductor release
 
+Fetch the version bump from Bioconductor into the *devel* branch:
+
+```
+## Switch to the biocdevel branch
+git checkout biocdevel
+## Getting the latest from svn
+git svn rebase
+## Doing also a git pull - to be on the save side.
+git pull bioc
+
+## Now checkout the devel branch and merge all changes.
+git checkout devel
+git merge biocdevel
+```
 
 
 ## Other notes
