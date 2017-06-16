@@ -108,6 +108,9 @@ git pull bioc
 ## Now checkout the devel branch and merge all changes.
 git checkout devel
 git merge biocdevel
+
+## Finally push devel back to github
+git push devel
 ```
 
 
